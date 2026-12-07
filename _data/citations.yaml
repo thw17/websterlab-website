@@ -215,38 +215,6 @@
   orcid: 0000-0002-4655-3773
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1371/journal.pcbi.1007128
-  title: Open collaborative writing with Manubot
-  authors:
-  - Daniel S. Himmelstein
-  - Vincent Rubinetti
-  - David R. Slochower
-  - Dongbo Hu
-  - Venkat S. Malladi
-  - Casey S. Greene
-  - Anthony Gitter
-  publisher: PLOS Computational Biology
-  date: '2020-12-04'
-  link: https://doi.org/c7np
-  orcid: 0000-0002-4655-3773
-  plugin: sources.py
-  file: sources.yaml
-  type: paper
-  description: Lorem ipsum _dolor_ **sit amet**, consectetur adipiscing elit, sed
-    do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  image: https://journals.plos.org/ploscompbiol/article/figure/image?size=inline&id=info:doi/10.1371/journal.pcbi.1007128.g001&rev=2
-  buttons:
-  - type: manubot
-    link: https://greenelab.github.io/meta-review/
-  - type: source
-    text: Manuscript Source
-    link: https://github.com/greenelab/meta-review
-  - type: website
-    link: http://manubot.org/
-  tags:
-  - open science
-  - collaboration
-  repo: greenelab/meta-review
 - id: doi:10.1101/573782
   title: Sequential compression of gene expression across dimensionalities and methods
     reveals no single best method or dimensionality
@@ -262,30 +230,711 @@
   orcid: 0000-0002-4655-3773
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1016/j.csbj.2020.05.017
-  title: Constructing knowledge graphs and their biomedical applications
+- id: doi:10.64898/2026.03.22.713509
+  title: "The Genetic Legacy of Introgression from Two Deeply Divergent Lineages in\
+    \ the Genus\n                  <i>Homo</i>"
   authors:
-  - David N. Nicholson
-  - Casey S. Greene
-  publisher: Computational and Structural Biotechnology Journal
-  date: '2020-01-01'
-  link: https://doi.org/gg7m48
-  image: https://ars.els-cdn.com/content/image/1-s2.0-S2001037020302804-gr1.jpg
+  - Alan R. Rogers
+  - Md Touhidul Islam
+  - Colin M. Brand
+  - Timothy H. Webster
+  publisher: bioRxiv
+  date: '2026-03-23'
+  link: https://doi.org/hbtt7s
+  image: images/2026_rogers.png
+  tags:
+  - introgression
+  - ancient DNA
+  - genomics
   plugin: sources.py
   file: sources.yaml
-- id: doi:10.7554/eLife.32822
-  title: Sci-Hub provides access to nearly all scholarly literature
+- id: doi:10.1038/s41598-025-07399-3
+  title: Climate, diet, and nutrition drive gut microbiome variation in a fruit-specialist
+    primate
   authors:
-  - Daniel S Himmelstein
-  - Ariel Rodriguez Romero
-  - Jacob G Levernier
-  - Thomas Anthony Munro
-  - Stephen Reid McLaughlin
-  - Bastian Greshake Tzovaras
-  - Casey S Greene
-  publisher: eLife
-  date: '2018-03-01'
-  link: https://doi.org/ckcj
-  image: https://iiif.elifesciences.org/lax:32822%2Felife-32822-fig8-v3.tif/full/863,/0/default.webp
+  - Nina Beeby
+  - Lahitsara Jean Pierre
+  - Razafindraibe Faustin Jean Guy
+  - Rakotonjatovo Justin
+  - "Tombotiana Aim\xE9 Victor"
+  - Giulia Rossi
+  - Lotte van den Hout
+  - Jessica M. Rothman
+  - Katherine R. Amato
+  - Timothy H. Webster
+  - Andrea L. Baden
+  publisher: Scientific Reports
+  date: '2025-07-01'
+  link: https://doi.org/hbtt85
+  image: images/2025_beeby.jpeg
+  tags:
+  - microbiome
+  - diet
+  - ecology
+  - behavior
+  - lemurs
+  - primates
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1111/mec.17600
+  title: Divergence in Regulatory Regions and Gene Duplications May Underlie Chronobiological
+    Adaptation in Desert Tortoises
+  authors:
+  - N. Jade Mellor
+  - Timothy H. Webster
+  - Hazel Byrne
+  - Avery S. Williams
+  - Taylor Edwards
+  - Dale F. DeNardo
+  - Melissa A. Wilson
+  - Kenro Kusumi
+  - Greer A. Dolby
+  publisher: Molecular Ecology
+  date: '2025-01-01'
+  link: https://doi.org/hbtt7q
+  image: images/2024_mellor.jpg
+  tags:
+  - genomics
+  - speciation
+  - reptiles
+  - adaptation
+  - tortoises
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1093/gbe/evae210
+  title: Sequence-Based Machine Learning Reveals 3D Genome Differences between Bonobos
+    and Chimpanzees
+  authors:
+  - Colin M Brand
+  - Shuzhen Kuang
+  - Erin N Gilbertson
+  - Evonne McArthur
+  - Katherine S Pollard
+  - Timothy H Webster
+  - John A Capra
+  publisher: Genome Biology and Evolution
+  date: '2024-10-09'
+  link: https://doi.org/hbtt7t
+  image: images/2023_brand.jpg
+  tags:
+  - genomics
+  - speciation
+  - chimpanzees and bonobos
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1093/gbe/evae018
+  title: Lack of Dosage Balance and Incomplete Dosage Compensation in the ZZ/ZW Gila
+    Monster (<i>Heloderma suspectum</i>) Revealed by De Novo Genome Assembly
+  authors:
+  - Timothy H Webster
+  - Annika Vannan
+  - Brendan J Pinto
+  - Grant Denbrock
+  - Matheo Morales
+  - Greer A Dolby
+  - Ian T Fiddes
+  - Dale F DeNardo
+  - Melissa A Wilson
+  publisher: Genome Biology and Evolution
+  date: '2024-02-06'
+  link: https://doi.org/gthj5n
+  image: images/2024_webster.jpg
+  tags:
+  - genomics
+  - reptiles
+  - sex chromosomes
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1371/journal.pone.0287609
+  title: Genomic and demographic processes differentially influence genetic variation
+    across the human X chromosome
+  authors:
+  - Daniel J. Cotter
+  - Timothy H. Webster
+  - Melissa A. Wilson
+  publisher: PLOS ONE
+  date: '2023-11-01'
+  link: https://doi.org/hbtt7z
+  image: images/2021_cotter.png
+  tags:
+  - genomics
+  - sex chromosomes
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.jaridenv.2023.105089
+  title: Characterizing fungal communities on Mojave desert tortoises (Gopherus agassizii)
+    in Arizona to uncover potential pathogens
+  authors:
+  - Daniel R. Kollath
+  - Greer A. Dolby
+  - Timothy H. Webster
+  - Bridget M. Barker
+  publisher: Journal of Arid Environments
+  date: '2023-12-01'
+  link: https://doi.org/hbtzjm
+  image: images/2023_kollath.jpg
+  tags:
+  - microbiome
+  - reptiles
+  - tortoises
+  - pathogens
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1073/pnas.2200858119
+  title: "Estimating bonobo (\n                    <i>Pan</i>\n                  \
+    \  <i>paniscus</i>\n                    ) and chimpanzee (\n                 \
+    \   <i>Pan</i>\n                    <i>troglodytes</i>\n                    )\
+    \ evolutionary history from nucleotide site patterns"
+  authors:
+  - Colin M. Brand
+  - Frances J. White
+  - Alan R. Rogers
+  - Timothy H. Webster
+  publisher: Proceedings of the National Academy of Sciences
+  date: '2022-04-22'
+  link: https://doi.org/hbtt73
+  image: images/2022_brand.png
+  tags:
+  - genomics
+  - chimpanzees and bonobos
+  - introgression
+  - primates
+  - speciation
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1073/pnas.2116681119
+  title: Signatures of adaptive evolution in platyrrhine primate genomes
+  authors:
+  - Hazel Byrne
+  - Timothy H. Webster
+  - Sarah F. Brosnan
+  - "Patr\xEDcia Izar"
+  - Jessica W. Lynch
+  publisher: Proceedings of the National Academy of Sciences
+  date: '2022-08-22'
+  link: https://doi.org/gsx574
+  image: images/2021_byrne.jpg
+  tags:
+  - genomics
+  - adaptation
+  - primates
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1126/sciadv.abd2274
+  title: "Comparative genomic analysis of sifakas (\n                    <i>Propithecus</i>\n\
+    \                    ) reveals selection for folivory and high heterozygosity\
+    \ despite endangered status"
+  authors:
+  - Elaine E. Guevara
+  - Timothy H. Webster
+  - Richard R. Lawler
+  - Brenda J. Bradley
+  - Lydia K. Greene
+  - Jeannin Ranaivonasy
+  - Joelisoa Ratsirarson
+  - R. Alan Harris
+  - Yue Liu
+  - Shwetha Murali
+  - Muthuswamy Raveendran
+  - Daniel S. T. Hughes
+  - Donna M. Muzny
+  - Anne D. Yoder
+  - Kim C. Worley
+  - Jeffrey Rogers
+  publisher: Science Advances
+  date: '2021-04-23'
+  link: https://doi.org/gqbbj3
+  image: images/2021_guevara.jpg
+  tags:
+  - genomics
+  - adaptation
+  - primates
+  - lemurs
+  - diet
+  - ecology
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1111/1755-0998.13260
+  title: "Urine as a high\u2010quality source of host genomic DNA from wild populations"
+  authors:
+  - Andrew T. Ozga
+  - Timothy H. Webster
+  - Ian C. Gilby
+  - Melissa A. Wilson
+  - Rebecca S. Nockerts
+  - Michael L. Wilson
+  - Anne E. Pusey
+  - Yingying Li
+  - Beatrice H. Hahn
+  - Anne C. Stone
+  publisher: Molecular Ecology Resources
+  date: '2021-01-01'
+  link: https://doi.org/gpf3x8
+  image: images/2020_ozga.png
+  tags:
+  - genomics
+  - methods
+  - chimpanzees and bonobos
+  - primate
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/s41598-021-90409-x
+  title: High-throughput phenotyping methods for quantifying hair fiber morphology
+  authors:
+  - Tina Lasisi
+  - Arslan A. Zaidi
+  - Timothy H. Webster
+  - Nicholas B. Stephens
+  - Kendall Routch
+  - Nina G. Jablonski
+  - Mark D. Shriver
+  publisher: Scientific Reports
+  date: '2021-06-01'
+  link: https://doi.org/hbtzzp
+  image: images/2020_lasisi.png
+  tags:
+  - methods
+  - hair
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/s41598-021-90170-1
+  title: Unique evolutionary trajectories of breast cancers with distinct genomic
+    and spatial heterogeneity
+  authors:
+  - Tanya N. Phung
+  - Timothy H. Webster
+  - Elizabeth Lenkiewicz
+  - Smriti Malasi
+  - Mariacarla Andreozzi
+  - Ann E. McCullough
+  - Karen S. Anderson
+  - Barbara A. Pockaj
+  - Melissa A. Wilson
+  - Michael T. Barrett
+  publisher: Scientific Reports
+  date: '2021-05-19'
+  link: https://doi.org/g6bxgc
+  image: images/2021_phung.jpg
+  tags:
+  - genomics
+  - cancer
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1101/2020.12.14.422788
+  title: "Soft sweeps predominate recent positive selection in bonobos (\n       \
+    \           <i>Pan paniscus</i>\n                  ) and chimpanzees (\n     \
+    \             <i>Pan troglodytes</i>\n                  )"
+  authors:
+  - Colin M. Brand
+  - Frances J. White
+  - Nelson Ting
+  - Timothy H. Webster
+  publisher: bioRxiv
+  date: '2020-12-14'
+  link: https://doi.org/hbtt77
+  image: images/2020_brand.png
+  tags:
+  - genomics
+  - primates
+  - adaptation
+  - chimpanzees and bonobos
+  - speciation
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.anbehav.2020.04.003
+  title: Genetic relatedness cannot explain social preferences in black-and-white
+    ruffed lemurs, Varecia variegata
+  authors:
+  - Andrea L. Baden
+  - Timothy H. Webster
+  - Brenda J. Bradley
+  publisher: Animal Behaviour
+  date: '2020-06-01'
+  link: https://doi.org/gpbskw
+  image: images/2020_baden.jpg
+  tags:
+  - lemurs
+  - fission-fusion
+  - behavior
+  - primates
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1093/gbe/evaa016
+  title: Discovery of a New TLR Gene and Gene Expansion Event through Improved Desert
+    Tortoise Genome Assembly with Chromosome-Scale Scaffolds
+  authors:
+  - Greer A Dolby
+  - Matheo Morales
+  - Timothy H Webster
+  - Dale F DeNardo
+  - Melissa A Wilson
+  - Kenro Kusumi
+  publisher: Genome Biology and Evolution
+  date: '2020-02-01'
+  link: https://doi.org/hbtt79
+  image: images/2020_dolby.png
+  tags:
+  - genomics
+  - tortoises
+  - reptiles
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.3390/v12020143
+  title: 'Virus Discovery in Desert Tortoise Fecal Samples: Novel Circular Single-Stranded
+    DNA Viruses'
+  authors:
+  - Joseph P. Orton
+  - Matheo Morales
+  - Rafaela S. Fontenele
+  - Kara Schmidlin
+  - Simona Kraberger
+  - Daniel J. Leavitt
+  - Timothy H. Webster
+  - Melissa A. Wilson
+  - Kenro Kusumi
+  - Greer A. Dolby
+  - Arvind Varsani
+  publisher: Viruses
+  date: '2020-01-26'
+  link: https://doi.org/gqkm5b
+  image: images/2020_orton.png
+  tags:
+  - tortoises
+  - reptiles
+  - microbiome
+  - pathogens
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.ympev.2020.106920
+  title: Comparing the selective landscape of TLR7 and TLR8 across primates reveals
+    unique sites under positive selection in Alouatta
+  authors:
+  - Nicole S. Torosin
+  - Hernan Argibay
+  - Timothy H. Webster
+  - Patrice Showers Corneli
+  - Leslie A. Knapp
+  publisher: Molecular Phylogenetics and Evolution
+  date: '2020-11-01'
+  link: https://doi.org/hbtz6w
+  image: images/2020_torosin_selection.jpg
+  tags:
+  - genomics
+  - primates
+  - adaptation
+  - pathogens
+  - sex chromosomes
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1002/ajpa.24086
+  title: "Positively selected variants in functionally important regions of\n    \
+    \                <scp>TLR7</scp>\n                    in\n                   \
+    \ <i>Alouatta guariba clamitans</i>\n                    with yellow fever virus\
+    \ exposure in Northern Argentina"
+  authors:
+  - Nicole S. Torosin
+  - Timothy H. Webster
+  - "Hern\xE1n Argibay"
+  - Candelaria Sanchez Fernandez
+  - Hebe Ferreyra
+  - Marcela Uhart
+  - Ilaria Agostini
+  - Leslie A. Knapp
+  publisher: American Journal of Physical Anthropology
+  date: '2020-06-25'
+  link: https://doi.org/hbtz6x
+  image: images/2020_torosin_argentina.png
+  tags:
+  - genomics
+  - primates
+  - adaptation
+  - pathogens
+  - sex chromosomes
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1093/gigascience/giz074
+  title: Identifying, understanding, and correcting technical artifacts on the sex
+    chromosomes in next-generation sequencing data
+  authors:
+  - Timothy H Webster
+  - Madeline Couse
+  - Bruno M Grande
+  - Eric Karlins
+  - Tanya N Phung
+  - Phillip A Richmond
+  - Whitney Whitford
+  - Melissa A Wilson
+  publisher: GigaScience
+  date: '2019-07-01'
+  link: https://doi.org/gf6kmf
+  image: images/xyalign_logo.png
+  tags:
+  - methods
+  - genomics
+  - sex chromosomes
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1101/490839
+  title: Successful exome capture and sequencing in lemurs using human baits
+  authors:
+  - Timothy H. Webster
+  - Elaine E. Guevara
+  - Richard R. Lawler
+  - Brenda J. Bradley
+  publisher: bioRxiv
+  date: '2018-12-18'
+  link: https://doi.org/gk2wnx
+  image: images/2018_webster_sifaka.png
+  tags:
+  - genomics
+  - methods
+  - primates
+  - lemurs
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/s41592-018-0046-7
+  title: 'Bioconda: sustainable and comprehensive software distribution for the life
+    sciences'
+  authors:
+  - "Bj\xF6rn Gr\xFCning"
+  - Ryan Dale
+  - "Andreas Sj\xF6din"
+  - Brad A. Chapman
+  - Jillian Rowe
+  - Christopher H. Tomkins-Tinch
+  - Renan Valieris
+  - "Johannes K\xF6ster"
+  publisher: Nature Methods
+  date: '2018-07-01'
+  link: https://doi.org/gd2xzp
+  image: images/2018_bioconda.png
+  tags:
+  - methods
+  - genomics
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.7287/peerj.preprints.3266v4
+  title: "Improved draft of the Mojave Desert tortoise genome,\n                 \
+    \ <i>Gopherus agassizii</i>\n                  , version 1.1"
+  authors:
+  - Timothy H Webster
+  - Greer A Dolby
+  - Melissa A Wilson Sayres
+  - Kenro Kusumi
+  publisher: PeerJ
+  date: '2018-01-31'
+  link: https://doi.org/hbtt8c
+  image: images/2018_gagassizii_leander_photo.jpg
+  tags:
+  - genomics
+  - reptiles
+  - tortoises
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1093/gbe/evw263
+  title: "Evolution of dosage compensation in\n            <i>Anolis carolinensis</i>\n\
+    \            , a reptile with XX/XY chromosomal sex determination"
+  authors:
+  - Shawn M. Rupp
+  - Timothy H. Webster
+  - Kimberly C. Olney
+  - Elizabeth D. Hutchins
+  - Kenro Kusumi
+  - Melissa A. Wilson Sayres
+  publisher: Genome Biology and Evolution
+  date: '2017-01-01'
+  link: https://doi.org/ggh635
+  image: images/2017_rupp.png
+  tags:
+  - genomics
+  - sex chromosomes
+  - reptiles
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.gde.2016.08.002
+  title: 'Genomic signatures of sex-biased demography: progress and prospects'
+  authors:
+  - Timothy H Webster
+  - Melissa A Wilson Sayres
+  publisher: Current Opinion in Genetics &amp; Development
+  date: '2016-12-01'
+  link: https://doi.org/ggwbqp
+  image: images/2016_webster.png
+  tags:
+  - review
+  - genomics
+  - sex chromosomes
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1002/ajp.22507
+  title: "Resource seasonality and reproduction predict fission\u2013fusion dynamics\
+    \ in black\u2010and\u2010white ruffed lemurs (<i>Varecia variegata</i>)"
+  authors:
+  - Andrea L. Baden
+  - Timothy H. Webster
+  - Jason M. Kamilar
+  publisher: American Journal of Primatology
+  date: '2016-02-01'
+  link: https://doi.org/f79mdp
+  image: images/2016_baden.png
+  tags:
+  - fission-fusion
+  - behavior
+  - primates
+  - lemurs
+  plugin: sources.py
+  file: sources.yaml
+- title: Chimpanzees at Semliki ignore oil palms
+  date: '2010-12-01'
+  image: images/2010_mcgrew.jpg
+  link: https://mahale.main.jp/PAN/17_2/17(2)_04.html
+  publisher: Pan Africa News
+  authors:
+  - William C. McGrew
+  - Linda F. Marchant
+  - Charlotte L.R. Payne
+  - Timothy H. Webster
+  - Kevin D. Hunt
+  tags:
+  - primates
+  - behavior
+  - culture
+  - chimpanzees and bonobos
+  - diet
+  plugin: sources.py
+  file: sources.yaml
+- title: Grooming hand-clasp by chimpanzees of the Mugiri community, Toro-Semliki
+    Wildlife Reserve, Uganda
+  date: '2009-07-01'
+  image: images/2009_webster.jpeg
+  link: https://mahale.main.jp/PAN/16_1/16(1)_02.html
+  publisher: Pan Africa News
+  authors:
+  - Timothy H. Webster
+  - Phineas R. Hodson
+  - Kevin D. Hunt
+  tags:
+  - primates
+  - behavior
+  - culture
+  - chimpanzees and bonobos
+  plugin: sources.py
+  file: sources.yaml
+- title: Coprophagy by the semi-habituated chimpanzees of Semliki, Uganda.
+  date: '2008-12-01'
+  image: images/2008_payne.png
+  link: https://mahale.main.jp/PAN/15_2/15(2)_06.html
+  publisher: Pan Africa News
+  authors:
+  - Charlotte L. R. Payne
+  - Timothy H. Webster
+  - Kevin D. Hunt
+  tags:
+  - primates
+  - behavior
+  - culture
+  - chimpanzees and bonobos
+  - diet
+  plugin: sources.py
+  file: sources.yaml
+- title: 'Well digging by Semliki chimpanzees: new data on laterality and hydrology'
+  date: '2013-06-01'
+  image: images/2014_mcgrew.jpeg
+  link: https://mahale.main.jp/PAN/20_1/20(1)_02.html
+  publisher: Pan Africa News
+  authors:
+  - William C. McGrew
+  - Linda F. Marchant
+  - Charlotte L.R. Payne
+  - Timothy H. Webster
+  - Kevin D. Hunt
+  tags:
+  - primates
+  - behavior
+  - culture
+  - chimpanzees and bonobos
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1186/s12862-015-0358-5
+  title: 'The origin of snakes: revealing the ecology, behavior, and evolutionary
+    history of early snakes using genomics, phenomics, and the fossil record'
+  authors:
+  - Allison Y Hsiang
+  - Daniel J Field
+  - Timothy H Webster
+  - Adam DB Behlke
+  - Matthew B Davis
+  - Rachel A Racicot
+  - Jacques A Gauthier
+  publisher: BMC Evolutionary Biology
+  date: '2015-05-20'
+  link: https://doi.org/f7cns2
+  image: images/2015_hsiang.jpg
+  tags:
+  - reptiles
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.jhevol.2014.02.005
+  title: "Selective insectivory at Toro-Semliki, Uganda: Comparative analyses suggest\
+    \ no \u2018savanna\u2019 chimpanzee pattern"
+  authors:
+  - Timothy H. Webster
+  - William C. McGrew
+  - Linda F. Marchant
+  - Charlotte L.R. Payne
+  - Kevin D. Hunt
+  publisher: Journal of Human Evolution
+  date: '2014-06-01'
+  link: https://doi.org/hbtt8g
+  image: images/2014_webster.jpg
+  tags:
+  - primates
+  - behavior
+  - culture
+  - chimpanzees and bonobos
+  - diet
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1007/s10764-013-9747-z
+  title: 'AVPR1A Variation in Chimpanzees (Pan troglodytes): Population Differences
+    and Association with Behavioral Style'
+  authors:
+  - Stephanie F. Anestis
+  - Timothy H. Webster
+  - Jason M. Kamilar
+  - M. Babette Fontenot
+  - David P. Watts
+  - Brenda J. Bradley
+  publisher: International Journal of Primatology
+  date: '2014-01-11'
+  link: https://doi.org/hbtt8h
+  image: images/2014_anestis.jpeg
+  tags:
+  - primates
+  - behavior
+  - chimpanzees and bonobos
+  - genetics
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1371/journal.pone.0047760
+  title: The Apolipoprotein E (APOE) Gene Appears Functionally Monomorphic in Chimpanzees
+    (Pan troglodytes)
+  authors:
+  - Annick M. McIntosh
+  - Calvin Bennett
+  - Dara Dickson
+  - Stephanie F. Anestis
+  - David P. Watts
+  - Timothy H. Webster
+  - M. Babette Fontenot
+  - Brenda J. Bradley
+  publisher: PLoS ONE
+  date: '2012-10-24'
+  link: https://doi.org/f4bz36
+  image: images/2012_mcintosh.png
+  tags:
+  - primates
+  - chimpanzees and bonobos
+  - genetics
   plugin: sources.py
   file: sources.yaml

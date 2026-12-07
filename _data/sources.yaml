@@ -28,6 +28,9 @@
 - id: doi:10.1101/573782
   remove: true
 
+- id: doi:10.6084/m9.figshare.4292924
+  remove: true
+
 - id: doi:10.1111/mec.70562
   image: images/2026_beeby.jpg
   tags:

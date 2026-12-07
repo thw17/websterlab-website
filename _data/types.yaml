@@ -6,10 +6,6 @@ principal-investigator:
   icon: fa-solid fa-microscope
   description: Principal Investigator
 
-assistant-professor:
-  icon: fa-solid fa-microscope
-  description: Assistant Professor
-
 postdoc:
   icon: fa-solid fa-glasses
   description: Postdoctoral Researcher
@@ -19,20 +15,16 @@ phd:
   description: PhD Student
 
 undergrad:
-  icon: fa-solid fa-user
+  icon: fa-solid fa-user-graduate
   description: Undergraduate Student
-
-research-specialist:
-  icon: fa-solid fa-flask
-  description: Research Specialist
 
 programmer:
   icon: fa-solid fa-code
   description: Programmer
 
-alumni:
-  icon: fa-solid fa-user-graduate
-  description: Alumni
+mascot:
+  icon: fa-solid fa-dog
+  description: Mascot
 
 # general
 

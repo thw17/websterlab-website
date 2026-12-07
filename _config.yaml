@@ -1,19 +1,19 @@
 # site properties and page defaults
-title: Webster Lab
-subtitle: The Primate Evolution and Genomics Lab (PEGL)
-description: The Primate Evolution and Genomics Lab (Webster Lab) in the Department of Anthropology at the University of Utah uses computational and genomic approaches to investigate evolution, ecology, and behavior.
-header: none
-footer: none
+title: Lab Website Template
+subtitle: by the Greene Lab
+description: An easy-to-use, flexible website template for labs, with automatic citations, GitHub tag imports, pre-built components, and more.
+header: images/background.jpg
+footer: images/background.jpg
 proofer: false
 
 # site social media and other links
 links:
-  email: timothy.h.webster@utah.edu
-  orcid: 0000-0003-1174-2395
-  google-scholar: vpKbTXgAAAAJ
-  github: thw17
-  bluesky: timwebster.bsky.social
-#  youtube: thw17
+  email: contact@your-lab.com
+  orcid: 0000-0001-8713-9213
+  google-scholar: ETJoidYAAAAJ
+  github: your-lab
+  twitter: YourLabHandle
+  youtube: YourLabChannel
 
 ### jekyll settings
 
@@ -71,3 +71,9 @@ exclude:
   - README.md
   - LICENSE.md
   - CITATION.cff
+
+# configure jekyll spaceship
+jekyll-spaceship:
+  mathjax-processor:
+    src:
+      - https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js

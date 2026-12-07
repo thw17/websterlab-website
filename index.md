@@ -1,17 +1,22 @@
 ---
 ---
 
-{% include banner.html image="images/Berg_adjusted_cropped.jpeg" %}
+# Lab Website Template
 
-# Welcome to the Primate Evolution and Genomics Lab!
+[Lab Website Template](https://github.com/greenelab/lab-website-template) is an easy-to-use, flexible website template for [labs](https://www.greenelab.com/).
+Spend less time worrying about managing a website and citations, and more time running your lab.
 
-**We're recruiting!! We have funding for one or more graduate students to start in Fall 2027 (the Dec 2026 application cycle).**
-
-**This website is currently under construction as of Oct 1, 2026**
-
-The Primate Evolution and Genomics Lab (PEGL) is part of the [Department of Anthropology](https://anthro.utah.edu) at the [University of Utah](https://www.utah.edu) and directed by Tim Webster.
-
-Our lab uses genomic data and computational methods to understand primate behavior, ecology, and evolution. Our work involves the development of software and methods, as well as the analysis of large, population genomic datasets. Current projects focus on a variety of taxa across the order Primates, as well as other nonprimate model systems.
+{%
+  include button.html
+  type="docs"
+  link="https://greene-lab.gitbook.io/lab-website-template-docs"
+%}
+{%
+  include button.html
+  type="github"
+  text="On GitHub"
+  link="greenelab/lab-website-template"
+%}
 
 {% include section.html %}
 

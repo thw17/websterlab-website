@@ -17,6 +17,15 @@
   repo: greenelab/meta-review
   remove: true
 
+- id: doi: 10.1111/mec.70562
+  tags:
+    - microbiome
+    - diet
+    - ecology
+    - behavior
+    - lemurs
+    - primates
+
 - id: doi:10.64898/2026.03.22.713509
   publisher: bioRxiv
   image: images/2026_rogers.png
